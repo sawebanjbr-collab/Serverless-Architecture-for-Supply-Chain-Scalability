@@ -1,0 +1,10 @@
+http://127.0.0.1:5000/api/dashboard
+
+http://127.0.0.1:5000/api/suppliers
+
+POST
+http://127.0.0.1:5000/api/orders
+
+http://127.0.0.1:5000/api/orders/1
+
+http://127.0.0.1:5000/api/dashboard
